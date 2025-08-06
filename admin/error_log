@@ -1,0 +1,16 @@
+[09-Jan-2022 20:29:19 Asia/Kolkata] PHP Warning:  move_uploaded_file(upload/admin/61daf847aa3947.png): failed to open stream: No such file or directory in /home/s3f10fc2go8n/public_html/projects/RPS/admin/profile.php on line 67
+[09-Jan-2022 20:29:19 Asia/Kolkata] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpTbplSQ' to 'upload/admin/61daf847aa3947.png' in /home/s3f10fc2go8n/public_html/projects/RPS/admin/profile.php on line 67
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Undefined variable: rowuser in /home/s3f10fc2go8n/public_html/projects/RPS/admin/header.php on line 137
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/admin/header.php on line 137
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Undefined variable: rowuser in /home/s3f10fc2go8n/public_html/projects/RPS/admin/header.php on line 151
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/admin/header.php on line 151
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Undefined variable: rowuser in /home/s3f10fc2go8n/public_html/projects/RPS/admin/header.php on line 156
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/admin/header.php on line 156
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Undefined variable: rowuser in /home/s3f10fc2go8n/public_html/projects/RPS/admin/header.php on line 170
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/admin/header.php on line 170
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Undefined variable: rowuser in /home/s3f10fc2go8n/public_html/projects/RPS/admin/header.php on line 170
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/admin/header.php on line 170
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Undefined variable: rowuser in /home/s3f10fc2go8n/public_html/projects/RPS/admin/nav.php on line 8
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/admin/nav.php on line 8
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Undefined variable: rowuser in /home/s3f10fc2go8n/public_html/projects/RPS/admin/nav.php on line 23
+[17-Jan-2022 19:07:45 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/admin/nav.php on line 23

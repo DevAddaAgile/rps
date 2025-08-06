@@ -1,0 +1,189 @@
+[10-Jan-2022 17:13:19 Asia/Kolkata] PHP Notice:  Undefined index: hide_subscribers in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 135
+[10-Jan-2022 17:13:22 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'hide_subscribers' in 'field list' in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php:59
+Stack trace:
+#0 /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php(59): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 59
+[13-Jan-2022 17:57:13 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/my-games.php on line 9
+[13-Jan-2022 17:57:13 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/my-games.php on line 9
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Undefined variable: user_game in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 86
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Undefined variable: count_subscribers in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 87
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Undefined variable: total_subscriptions in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 88
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[17-Jan-2022 17:46:50 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Undefined variable: user_game in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 86
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Undefined variable: count_subscribers in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 87
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Undefined variable: total_subscriptions in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 88
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[17-Jan-2022 19:09:51 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: user_game in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 86
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: count_subscribers in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 87
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: total_subscriptions in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 88
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: percent in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 59
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: wallet in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 67
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 67
+[17-Jan-2022 20:16:03 Asia/Kolkata] PHP Notice:  Undefined variable: count_subscribers in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 75
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: user_game in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 86
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: count_subscribers in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 87
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: total_subscriptions in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 88
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: percent in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 73
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: wallet in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 81
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 81
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: count_subscribers in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 89
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: today in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 97
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: week in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 105
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Undefined variable: revenue_month in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 113
+[18-Jan-2022 19:07:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/dashboard.php on line 113
+[24-Jan-2022 08:59:43 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 08:59:43 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 08:59:43 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 08:59:43 UTC] PHP Notice:  Undefined variable: conn in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 4
+[24-Jan-2022 08:59:43 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 4
+[24-Jan-2022 08:59:52 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 08:59:52 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 08:59:52 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 08:59:52 UTC] PHP Notice:  Undefined variable: conn in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 4
+[24-Jan-2022 08:59:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 4
+[24-Jan-2022 09:00:07 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 09:00:07 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 09:00:07 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 09:00:07 UTC] PHP Notice:  Undefined variable: conn in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 4
+[24-Jan-2022 09:00:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 4
+[24-Jan-2022 09:00:43 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 09:00:43 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 09:00:43 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 1
+[24-Jan-2022 09:00:43 UTC] PHP Notice:  Undefined variable: conn in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 4
+[24-Jan-2022 09:00:43 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/s3f10fc2go8n/public_html/projects/RPS/activate.php on line 4
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Undefined variable: user_game in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 86
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Undefined variable: count_subscribers in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 87
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Undefined variable: total_subscriptions in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 88
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[24-Jan-2022 18:33:39 Asia/Kolkata] PHP Notice:  Undefined index: user_id in /home/s3f10fc2go8n/public_html/projects/RPS/wallet.php on line 92
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: user_game in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 86
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: count_subscribers in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 87
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: total_subscriptions in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 88
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 50
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 50
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 52
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 52
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 53
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 53
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 54
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 54
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 55
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 55
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 63
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 63
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 64
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 64
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 65
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 65
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 66
+[26-Jan-2022 12:22:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/my-account.php on line 66
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 65
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 81
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 82
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 83
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 84
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: user_game in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 86
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: count_subscribers in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 87
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: total_subscriptions in /home/s3f10fc2go8n/public_html/projects/RPS/user-profile-details.php on line 88
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/user-sidebar.php on line 9
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 107
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 107
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 117
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 117
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 126
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 126
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 135
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 135
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 144
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 144
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Undefined variable: rowS in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 153
+[02-Feb-2022 14:37:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/s3f10fc2go8n/public_html/projects/RPS/privacy.php on line 153
+[02-Feb-2022 15:01:03 Asia/Kolkata] PHP Warning:  A non-numeric value encountered in /home/s3f10fc2go8n/public_html/projects/RPS/game-details.php on line 50
